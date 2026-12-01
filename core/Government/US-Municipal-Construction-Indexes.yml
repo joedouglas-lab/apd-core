@@ -1,0 +1,31 @@
+---
+title: US Municipal Construction, Permit Valuation & Compliance Indexes
+homepage: https://github.com/joedouglas-lab/uspipeline-open-datasets
+category: Government
+description: Open CC BY 4.0 empirical benchmarks of municipal building permits, code-enforcement cases, P25/Median/P75 declared valuations (unvalued fee-schedule filings recorded as null), Solar/EV/ADU shares across 40 US jurisdictions, and 51-state contractor licensing coverage.
+version: 2026.12.1
+keywords: building permits, code enforcement, housing construction, solar adoption, municipal open data
+image:
+temporal: 2005-2026
+spatial: United States
+access_level: public
+copyrights:
+accrual_periodicity: monthly
+specification:
+data_quality: true
+data_dictionary: https://github.com/joedouglas-lab/uspipeline-open-datasets/blob/main/indexes/DATACARD.md
+language: en
+license: CC BY 4.0
+publisher:
+  - name: US Pipeline.AI Engineering & Municipal Research Team
+    web: https://github.com/joedouglas-lab/uspipeline-open-datasets
+organization:
+  - name: DX Properties LLC
+    web: https://uspipeline.ai/open-datasets/indexes/
+issued_time: 2026.12
+sources:
+  - name: US Municipal Open Data Portals & State Licensing Boards
+    access_url: https://github.com/joedouglas-lab/uspipeline-open-datasets/tree/main/indexes
+references:
+  - title: US Municipal Construction Indexes Methodology (v2026.12.1)
+    reference: https://uspipeline.ai/open-datasets/indexes/
